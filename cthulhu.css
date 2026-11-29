@@ -5,7 +5,7 @@
 
    Author  AzureBelmont
    Repo    github.com/AzureBelmont/aither-css
-   Version 0.9 preview
+   Version 0.10 preview
    Base    Site style must be set to "Aither Dark".
    Install Settings -> General -> External CSS Stylesheet
 
@@ -2439,7 +2439,8 @@ html body::before{
   background: linear-gradient(180deg,#061822 0%,#03080c 45%,#020609 100%);
 }
 html body .panel__heading,
-html body .panel__heading a{
+html body .panel__heading a,
+html body .panel__heading a:visited{
   color: var(--at-text) !important;
 }
 html body i.category__icon{
@@ -2546,7 +2547,8 @@ html body a.torrent-search--list__name:visited{
 }
 html body .panelV2 > .panel__heading,
 html body .panel__heading,
-html body .panel__heading a{
+html body .panel__heading a,
+html body .panel__heading a:visited{
   color: var(--at-text) !important;
 }
 html body .panel__heading > a:not(.user-tag__link)::after{
