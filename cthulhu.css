@@ -5,7 +5,7 @@
 
    Author  AzureBelmont
    Repo    github.com/AzureBelmont/aither-css
-   Version 0.2 preview
+   Version 0.3 preview
    Base    Site style must be set to "Aither Dark".
    Install Settings -> General -> External CSS Stylesheet
 
@@ -3184,8 +3184,8 @@ html body:has(.top-nav__icon-bar > li:nth-child(7)){--ab-right:374px;}
 html body nav.secondary-nav::before{content:"";position:absolute;top:0;right:0;width:640px;height:var(--bar);z-index:-1;pointer-events:none;background:var(--ab-surface) no-repeat right top/640px 110px;}
 html body::after{content:"";position:fixed;top:0;right:calc(var(--ab-right) + var(--gut));width:640px;height:110px;z-index:-1;pointer-events:none;background:var(--ab-surface) no-repeat right top/640px 110px;}
 html body .top-nav::before{content:"";position:fixed;left:0;top:0;width:var(--rail);height:100vh;z-index:-1;pointer-events:none;background:var(--ab-sea) no-repeat left top/236px 900px;}
-html body nav.top-nav > ul.top-nav__main-menus > li:nth-last-child(3){position:relative !important;}
-html body nav.top-nav > ul.top-nav__main-menus > li:nth-last-child(3)::before{content:"";position:absolute;right:-6px;top:0;bottom:0;width:92px;z-index:-1;pointer-events:none;background:var(--ab-duck) no-repeat right center/contain;}
+html body nav.top-nav > ul.top-nav__main-menus > li:nth-last-child(2 of :has(> ul)){position:relative !important;}
+html body nav.top-nav > ul.top-nav__main-menus > li:nth-last-child(2 of :has(> ul))::before{content:"";position:absolute;right:-6px;top:0;bottom:0;width:92px;z-index:-1;pointer-events:none;background:var(--ab-duck) no-repeat right center/contain;}
 html body nav.secondary-nav > ol.breadcrumbsV2,html body nav.secondary-nav > ul.nav-tabsV2{background:#03080c !important;box-shadow:0 0 0 9px #03080c,16px 0 12px 5px #03080c,-10px 0 10px 5px #03080c !important;}
 html body nav.top-nav > ul.top-nav__main-menus > li:first-of-type::before,html body nav.top-nav > ul.top-nav__main-menus > li:first-of-type::after,html body nav.top-nav > ul.top-nav__main-menus > li:nth-of-type(2)::before{content:"";position:fixed;left:198px;top:148px;width:9px;height:9px;z-index:-1;pointer-events:none;box-sizing:border-box;border:1px solid rgba(197,241,252,.8);border-radius:50%;background:radial-gradient(circle at 34% 30%,rgba(255,255,255,.85) 0 14%,transparent 16%);}
 html body nav.top-nav > ul.top-nav__main-menus > li:first-of-type::after{left:152px;top:39%;width:6px;height:6px;}
@@ -3198,8 +3198,8 @@ html body .top-nav ul.top-nav__ratio-bar::before{content:"";position:absolute;le
 html body nav.top-nav > ul.top-nav__main-menus > li:first-of-type::before{animation:ab-bob 5.2s ease-in-out infinite;}
 html body nav.top-nav > ul.top-nav__main-menus > li:first-of-type::after{animation:ab-bob 6.6s ease-in-out -2s infinite;}
 html body nav.top-nav > ul.top-nav__main-menus > li:nth-of-type(2)::before{animation:ab-bob 5.9s ease-in-out -3.4s infinite;}
-html body nav.top-nav > ul.top-nav__main-menus > li:nth-last-child(2)::before,html body nav.top-nav > ul.top-nav__main-menus > li:nth-last-child(2)::after,html::after{content:"";position:fixed;left:200px;bottom:130px;width:20px;height:28px;z-index:-1;pointer-events:none;background:var(--ab-jelly) no-repeat center/contain;opacity:0;animation:ab-rise 34s linear infinite,ab-drift 5.4s ease-in-out infinite alternate;will-change:translate,transform,opacity;}
-html body nav.top-nav > ul.top-nav__main-menus > li:nth-last-child(2)::after{left:20px;width:14px;height:20px;animation-duration:44s,6.6s;animation-delay:-18s,-2s;}
+html body nav.top-nav > ul.top-nav__main-menus > li:nth-last-child(1 of :has(> ul))::before,html body nav.top-nav > ul.top-nav__main-menus > li:nth-last-child(1 of :has(> ul))::after,html::after{content:"";position:fixed;left:200px;bottom:130px;width:20px;height:28px;z-index:-1;pointer-events:none;background:var(--ab-jelly) no-repeat center/contain;opacity:0;animation:ab-rise 34s linear infinite,ab-drift 5.4s ease-in-out infinite alternate;will-change:translate,transform,opacity;}
+html body nav.top-nav > ul.top-nav__main-menus > li:nth-last-child(1 of :has(> ul))::after{left:20px;width:14px;height:20px;animation-duration:44s,6.6s;animation-delay:-18s,-2s;}
 html::after{left:calc(100% - 260px);width:24px;height:34px;animation-duration:41s,6s;animation-delay:-27s,-3s;}
 }
 @supports (animation-timeline:scroll()){
