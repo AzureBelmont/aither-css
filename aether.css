@@ -5,7 +5,7 @@
 
    Author  AzureBelmont
    Repo    github.com/AzureBelmont/aither-css
-   Version 1.5
+   Version 1.6
    Base    Site style must be set to "Aither Dark".
    Install Settings -> General -> External CSS Stylesheet
 
@@ -1964,6 +1964,14 @@ html body li.top-nav__dropdown ul li a.top-nav__username:hover{
   html body .top-nav__icon-bar > li.top-nav__dropdown{
     padding-bottom: 14px !important;
     margin-bottom: -14px !important;
+  }
+  html body .top-nav__icon-bar > li.top-nav__dropdown:hover::after{
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 34px;
+    width: 320px;
+    height: 22px;
   }
   html body > main [class*="__component"],
   html body > main [class*="__filters"]{

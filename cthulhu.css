@@ -5,7 +5,7 @@
 
    Author  AzureBelmont
    Repo    github.com/AzureBelmont/aither-css
-   Version 0.10 preview
+   Version 0.13 preview
    Base    Site style must be set to "Aither Dark".
    Install Settings -> General -> External CSS Stylesheet
 
@@ -1965,6 +1965,14 @@ html body li.top-nav__dropdown ul li a.top-nav__username:hover{
     padding-bottom: 14px !important;
     margin-bottom: -14px !important;
   }
+  html body .top-nav__icon-bar > li.top-nav__dropdown:hover::after{
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 34px;
+    width: 320px;
+    height: 22px;
+  }
   html body > main [class*="__component"],
   html body > main [class*="__filters"]{
     margin-left: 0 !important;
@@ -3180,7 +3188,6 @@ html body::before{background:var(--ab-snow) repeat 0 0/480px 480px,linear-gradie
 html body table tbody > tr:only-child > td[colspan]:only-child:not(:has(form,table,input,select,textarea,img,ul,ol,div,i,svg)){text-align:center !important;padding:30px 16px 28px !important;color:var(--at-text-dim) !important;font-size:13px !important;letter-spacing:.02em !important;background:transparent !important;}
 html body table tbody > tr:only-child > td[colspan]:only-child:not(:has(form,table,input,select,textarea,img,ul,ol,div,i,svg))::before{content:"";display:block;width:92px;height:78px;margin:0 auto 10px;background:var(--ab-duck) no-repeat center/contain;opacity:.85;}
 @media (min-width:1400px){
-html body .top-nav__icon-bar > li.top-nav__dropdown:hover::after{content:"";position:absolute;right:0;top:34px;width:320px;height:22px;}
 html body:has(.top-nav__icon-bar > li:nth-child(5)){--ab-right:266px;}
 html body:has(.top-nav__icon-bar > li:nth-child(6)){--ab-right:320px;}
 html body:has(.top-nav__icon-bar > li:nth-child(7)){--ab-right:374px;}
