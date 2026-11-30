@@ -2048,27 +2048,3 @@ html body tbody tr:has(> td.torrent-activity-indicator--seeding) > td:first-chil
 html body tbody tr[class*="sticky"]:has(> td.torrent-activity-indicator--seeding) > td:first-child{
   box-shadow: inset 4px 0 0 var(--torrent-row-seeders-fg, #3fb618), inset 7px 0 0 var(--at-accent, var(--k-accent, currentColor)) !important;
 }
-html body td.torrent-activity-indicator--seeding,
-html body td.torrent-activity-indicator--seeding a{
-  text-shadow: none !important;
-}
-
-html body td.torrent-activity-indicator--seeding a.torrent__seeder-count{
-  position: relative !important;
-  z-index: 0 !important;
-}
-html body td.torrent-activity-indicator--seeding a.torrent__seeder-count::after{
-  content: "" !important;
-  position: absolute !important;
-  left: 50% !important;
-  top: 50% !important;
-  width: calc(100% + 6px) !important;
-  min-width: 30px !important;
-  height: 24px !important;
-  transform: translate(-50%, -50%) !important;
-  border-radius: 6px !important;
-  background: rgba(63, 182, 24, .22) !important;
-  background: color-mix(in srgb, var(--torrent-row-seeders-fg, #3fb618) 22%, transparent) !important;
-  z-index: -1 !important;
-  pointer-events: none !important;
-}
