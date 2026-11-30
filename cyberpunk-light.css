@@ -2130,10 +2130,3 @@ html body li.top-nav__dropdown ul li a.top-nav__username:hover{
     display: none !important;
   }
 }
-
-html body tbody tr:has(> td.torrent-activity-indicator--seeding) > td:first-child{
-  box-shadow: inset 4px 0 0 var(--torrent-row-seeders-fg, #3fb618) !important;
-}
-html body tbody tr[class*="sticky"]:has(> td.torrent-activity-indicator--seeding) > td:first-child{
-  box-shadow: inset 4px 0 0 var(--torrent-row-seeders-fg, #3fb618), inset 7px 0 0 var(--at-accent, var(--k-accent, currentColor)) !important;
-}
