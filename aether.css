@@ -5,7 +5,7 @@
 
    Author  AzureBelmont
    Repo    github.com/AzureBelmont/aither-css
-   Version 1.6
+   Version 1.7
    Base    Site style must be set to "Aither Dark".
    Install Settings -> General -> External CSS Stylesheet
 
@@ -1738,6 +1738,17 @@ html body label.form__label.form__label--floating{
 html body li.top-nav__dropdown ul li a.top-nav__username:hover{
   background-color: var(--at-accent-faint, var(--k-accent-faint)) !important;
   box-shadow: 0 6px 0 0 var(--at-accent-faint, var(--k-accent-faint)) !important;
+}
+
+html body tbody tr:has(> td.torrent-activity-indicator--seeding) > td:first-child{
+  box-shadow: inset 4px 0 0 var(--torrent-row-seeders-fg, #3fb618) !important;
+}
+html body tbody tr[class*="sticky"]:has(> td.torrent-activity-indicator--seeding) > td:first-child{
+  box-shadow: inset 4px 0 0 var(--torrent-row-seeders-fg, #3fb618), inset 7px 0 0 var(--at-accent, var(--k-accent, currentColor)) !important;
+}
+html body td.torrent-activity-indicator--seeding,
+html body td.torrent-activity-indicator--seeding a{
+  text-shadow: none !important;
 }
 
 @media (min-width:1400px){
