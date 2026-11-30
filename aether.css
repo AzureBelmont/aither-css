@@ -5,7 +5,7 @@
 
    Author  AzureBelmont
    Repo    github.com/AzureBelmont/aither-css
-   Version 1.9
+   Version 1.10
    Base    Site style must be set to "Aither Dark".
    Install Settings -> General -> External CSS Stylesheet
 
@@ -1746,6 +1746,25 @@ html body tbody tr:has(> td.torrent-activity-indicator--seeding) > td:first-chil
 html body tbody tr[class*="sticky"]:has(> td.torrent-activity-indicator--seeding) > td:first-child{
   box-shadow: inset 4px 0 0 var(--torrent-row-seeders-fg, #3fb618), inset 7px 0 0 var(--at-accent, var(--k-accent, currentColor)) !important;
 }
+
+html body main.page__stats--group-requirements{--key-value-even-bg:rgba(200,208,255,.035);}
+html body main.page__stats--group-requirements .group-requirements__path-wrapper{gap:8px !important;padding:10px 12px 14px !important;}
+html body main.page__stats--group-requirements .group-requirements__path-wrapper > h3{font-size:12px !important;font-weight:600 !important;letter-spacing:.14em !important;text-transform:uppercase !important;color:var(--at-text2) !important;margin:6px 0 4px !important;padding-bottom:8px !important;border-bottom:1px solid rgba(200,208,255,.07) !important;}
+html body main.page__stats--group-requirements .group-requirements__group-wrapper{border:1px solid rgba(200,208,255,.07) !important;border-radius:12px !important;transition:border-color .15s ease,background-color .15s ease,box-shadow .15s ease !important;}
+main .group-requirements__group-wrapper:hover{background-color:var(--key-value-even-bg) !important;}
+html body main.page__stats--group-requirements .group-requirements__group-wrapper:hover{border-color:rgba(232,201,138,.38) !important;}
+html body main.page__stats--group-requirements .group-requirements__group-wrapper-highlight{border-color:rgba(232,201,138,.55) !important;box-shadow:0 0 0 1px rgba(232,201,138,.25),0 0 14px rgba(232,201,138,.18) !important;}
+html body main.page__stats--group-requirements .group-requirements__group-wrapper.is-collapsed > .group-requirements__group--requirement-row-dropdown{top:50% !important;transform:translateY(-50%) !important;}
+html body main.page__stats--group-requirements .group-requirements__group-wrapper.is-extended > .group-requirements__group--requirement-row-dropdown{top:8px !important;}
+html body main.page__stats--group-requirements .group-requirements__group--header h3{font-size:16px !important;margin:14px 0 !important;}
+html body main.page__stats--group-requirements .group-requirements__group--perks-wrapper{gap:6px !important;padding:10px 12px !important;}
+html body main.page__stats--group-requirements .group-requirements__perk{border-radius:999px !important;}
+html body main.page__stats--group-requirements .group-requirements__perk-extended{border-radius:999px !important;padding:4px 10px !important;}
+html body main.page__stats--group-requirements .group-requirements__group--content-wrapper > p.text-center{font-size:11px !important;font-weight:600 !important;letter-spacing:.14em !important;text-transform:uppercase !important;color:var(--at-text2) !important;margin:4px 0 10px !important;}
+html body main.page__stats--group-requirements .group-requirements__group--requirement-wrapper{gap:2px !important;padding:0 10px 10px !important;}
+html body main.page__stats--group-requirements .group-requirements__group--requirement-row{padding:9px 12px !important;border-radius:8px !important;}
+html body main.page__stats--group-requirements .group-requirements__group--requirement-multirow{gap:2px !important;border-radius:10px !important;}
+html body main.page__stats--group-requirements .group-requirements__group--separator{margin:8px 12px 2px !important;color:var(--at-text2) !important;}
 
 @media (min-width:1400px){
   html body{
