@@ -5,7 +5,7 @@
 
    Author  AzureBelmont
    Repo    github.com/AzureBelmont/aither-css
-   Version 0.18 preview
+   Version 0.19 preview
    Base    Site style must be set to "Aither Dark".
    Install Settings -> General -> External CSS Stylesheet
 
@@ -2153,7 +2153,7 @@ html body main.page__stats--group-requirements .group-requirements__group--separ
     grid-row: 1 / span 60 !important;
     position: sticky !important;
     top: calc(var(--bar) + 10px) !important;
-    max-height: calc(100vh - var(--bar) - 20px) !important;
+    max-height: calc(100vh - var(--bar) - 20px - var(--al,0px)) !important;
     overflow-x: hidden !important;
     overflow-y: auto !important;
     grid-template-columns: minmax(0,1fr) !important;
@@ -2320,7 +2320,7 @@ html body main.page__stats--group-requirements .group-requirements__group--separ
     grid-row: 1 / span 60 !important;
     position: sticky !important;
     top: calc(var(--bar) + 10px) !important;
-    max-height: calc(100vh - var(--bar) - 20px) !important;
+    max-height: calc(100vh - var(--bar) - 20px - var(--al,0px)) !important;
     overflow-x: hidden !important;
     overflow-y: auto !important;
     margin: 0 !important;
@@ -2448,6 +2448,35 @@ html body main.page__stats--group-requirements .group-requirements__group--separ
   }
   html body header:has(.top-nav__icon-bar > li:nth-child(7)) nav.secondary-nav{
     right: calc(374px + var(--gut)) !important;
+  }
+}
+@media (min-width:1400px){
+  html body:has(> div.alerts > section.alert){
+    --al: 52px;
+  }
+  html body > div.alerts{
+    background: transparent !important;
+    gap: 6px !important;
+    padding: 10px 22px 0 !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    max-width: var(--col) !important;
+    box-sizing: border-box !important;
+  }
+  html body > div.alerts > section.alert{
+    min-height: 42px !important;
+    box-sizing: border-box !important;
+    padding: 6px 16px !important;
+    border: 1px solid rgba(170,226,240,.07) !important;
+    border-radius: 12px !important;
+    background: rgba(170,226,240,.035) !important;
+  }
+  html body > div.alerts > section.alert > .alert__content{
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: baseline !important;
+    justify-content: center !important;
+    gap: 2px 14px !important;
   }
 }
 
@@ -3257,7 +3286,7 @@ html body nav.secondary-nav{view-transition-name:ae-bar;}
 @media (min-width:1600px){
 html body main.page__home > article{display:grid !important;grid-template-columns:minmax(0,1fr) clamp(380px,27vw,480px) !important;column-gap:16px !important;row-gap:0 !important;align-items:start !important;align-content:start !important;grid-auto-rows:min-content !important;}
 html body main.page__home > article > *{grid-column:1 !important;min-width:0 !important;margin-bottom:10px !important;}
-html body main.page__home > article > #chatbody:not(.chatbox--fullscreen){grid-column:2 !important;grid-row:1 / span 40 !important;position:sticky !important;top:calc(var(--bar) + 10px) !important;height:calc(100vh - var(--bar) - 20px) !important;margin:0 !important;overflow:hidden !important;}
+html body main.page__home > article > #chatbody:not(.chatbox--fullscreen){grid-column:2 !important;grid-row:1 / span 40 !important;position:sticky !important;top:calc(var(--bar) + 10px) !important;height:calc(100vh - var(--bar) - 20px - var(--al,0px)) !important;margin:0 !important;overflow:hidden !important;}
 html body main.page__home > article > #chatbody:not(.chatbox--fullscreen) > div:has(> #chatbox_header){height:100% !important;display:flex !important;flex-direction:column !important;}
 html body main.page__home #chatbody:not(.chatbox--fullscreen) #chatbox_header,html body main.page__home #chatbody:not(.chatbox--fullscreen) #chatbox_tabs{flex:none !important;}
 html body main.page__home #chatbody:not(.chatbox--fullscreen) .chatbox__chatroom{flex:1 1 auto !important;min-height:0 !important;height:auto !important;max-height:none !important;}
