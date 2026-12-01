@@ -21,6 +21,7 @@
    --at-green         #30D158    systemGreen  seeders / success
    --at-red           #FF453A    systemRed    leechers / error
    ========================================================== */
+@import url('https://azurebelmont.github.io/aither-css/trimmings.css');
 :root {
   --quick-search-border-radius: 9px;
   --key-value-padding: 10px;

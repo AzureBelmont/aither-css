@@ -22,6 +22,7 @@
    --at-green         #7fd8a8   Shoot        seeders / success
    --at-red           #f08a8a   Tulip        leechers / error
    ========================================================== */
+@import url('https://azurebelmont.github.io/aither-css/trimmings.css');
 :root {
   --quick-search-border-radius: 9px;
   --key-value-padding: 10px;

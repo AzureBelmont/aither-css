@@ -76,6 +76,7 @@
    x edges so the horizontal repeat has none either.
    Animation is disabled under prefers-reduced-motion.
    ========================================================== */
+@import url('https://azurebelmont.github.io/aither-css/trimmings.css');
 :root {
   --quick-search-border-radius: 9px;
   --key-value-padding: 10px;

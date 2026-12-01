@@ -18,6 +18,7 @@
    --k-text2        #888888    muted        secondary text
    --k-text3        #404040    hairline     borders / tint
    ========================================================== */
+@import url('https://azurebelmont.github.io/aither-css/trimmings.css');
 :root {
   --quick-search-border-radius: 9px;
   --key-value-padding: 10px;

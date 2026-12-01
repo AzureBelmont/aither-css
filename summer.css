@@ -22,6 +22,7 @@
    --at-green         #5fe0a8   Lagoon       seeders / success
    --at-red           #ff6b6b                leechers / error
    ========================================================== */
+@import url('https://azurebelmont.github.io/aither-css/trimmings.css');
 :root {
   --quick-search-border-radius: 9px;
   --key-value-padding: 10px;

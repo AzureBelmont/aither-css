@@ -22,6 +22,7 @@
    --at-green         #7fe0a0   Mistletoe    seeders / success
    --at-red           #f28b8b   Berry        leechers / error
    ========================================================== */
+@import url('https://azurebelmont.github.io/aither-css/trimmings.css');
 :root {
   --quick-search-border-radius: 9px;
   --key-value-padding: 10px;

@@ -28,6 +28,7 @@
    --at-green         #7ed36f   Kokiri       seeders / success
    --at-red           #ff7a7a   Heart        leechers / error
    ========================================================== */
+@import url('https://azurebelmont.github.io/aither-css/trimmings.css');
 :root {
   --quick-search-border-radius: 9px;
   --key-value-padding: 10px;

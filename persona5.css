@@ -60,6 +60,7 @@
    between sections still show the art -- and the chat is
    excluded so it keeps its 0.82.
    ========================================================== */
+@import url('https://azurebelmont.github.io/aither-css/trimmings.css');
 :root {
   --key-value-padding: 10px;
   --p5-yellow:     #e60012;

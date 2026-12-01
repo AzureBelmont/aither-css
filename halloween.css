@@ -22,6 +22,7 @@
    --at-green         #7fff6a   Slime        seeders / success
    --at-red           #e84a5a   Blood        leechers / error
    ========================================================== */
+@import url('https://azurebelmont.github.io/aither-css/trimmings.css');
 :root {
   --quick-search-border-radius: 9px;
   --key-value-padding: 10px;

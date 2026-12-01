@@ -21,6 +21,7 @@
    --at-green         #5dcaa5    laurel       seeders / success
    --at-red           #f08060    ember        leechers / error
    ========================================================== */
+@import url('https://azurebelmont.github.io/aither-css/trimmings.css');
 :root {
   --quick-search-border-radius: 9px;
   --key-value-padding: 10px;

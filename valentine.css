@@ -22,6 +22,7 @@
    --at-green         #7fd8a8   Stem         seeders / success
    --at-red           #ff8a6b   Ember        leechers / error
    ========================================================== */
+@import url('https://azurebelmont.github.io/aither-css/trimmings.css');
 :root {
   --quick-search-border-radius: 9px;
   --key-value-padding: 10px;

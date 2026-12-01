@@ -22,6 +22,7 @@
    --at-green         #39ff14   Neon green   seeders / success
    --at-red           #ff003c   Alert red    leechers / error
    ========================================================== */
+@import url('https://azurebelmont.github.io/aither-css/trimmings.css');
 :root {
   --key-value-padding: 10px;
   --cp-yellow:     #f9f002;

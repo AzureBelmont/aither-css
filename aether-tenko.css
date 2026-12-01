@@ -6,7 +6,7 @@
 
    Author  AzureBelmont
    Repo    github.com/AzureBelmont/aither-css
-   Version 1.9
+   Version 1.10
    Base    Site style must be set to "Aither Dark".
    Install Settings -> General -> External CSS Stylesheet
 
@@ -21,6 +21,8 @@
    --at-green    #5fd3a0   Green         seeders / success
    --at-red      #f07b86   Red           leechers / error
    ========================================================== */
+@import url('https://azurebelmont.github.io/aither-css/trimmings.css');
+
 :root {
   --quick-search-border-radius: 9px;
   --key-value-padding: 10px;
@@ -1759,6 +1761,9 @@ html body main.page__stats--group-requirements .group-requirements__group--requi
 html body main.page__stats--group-requirements .group-requirements__group--requirement-row{padding:9px 12px !important;border-radius:8px !important;}
 html body main.page__stats--group-requirements .group-requirements__group--requirement-multirow{gap:2px !important;border-radius:10px !important;}
 html body main.page__stats--group-requirements .group-requirements__group--separator{margin:8px 12px 2px !important;color:var(--at-text2) !important;}
+@media (min-width:1400px){
+html body{--trim-x:14px;--trim-y:12px;}
+}
 
 @media (min-width:1400px){
   html body{
@@ -3271,6 +3276,7 @@ html body nav.secondary-nav > ol.breadcrumbsV2{max-width:calc(100% - var(--tk-tr
 @keyframes tk-twinkle{0%,100%{opacity:.18;transform:scale(.7);}50%{opacity:1;transform:scale(1.15) rotate(18deg);}}
 @keyframes tk-rise{0%{translate:0 0;opacity:0;}12%{opacity:.9;}82%{opacity:.7;}100%{translate:0 -74vh;opacity:0;}}
 @keyframes tk-drift{from{transform:translateX(-9px);}to{transform:translateX(11px);}}
+@media (min-width:1400px){html body{--trim-x:15px;--trim-y:13px;}}
 @view-transition{navigation:auto;}
 @media (prefers-reduced-motion:reduce){
 @view-transition{navigation:none;}

@@ -48,6 +48,7 @@
    traced from the wallpaper itself. The skyline sits at
    z-index -1 so it stays behind page content.
    ========================================================== */
+@import url('https://azurebelmont.github.io/aither-css/trimmings.css');
 :root {
   --quick-search-border-radius: 9px;
   --key-value-padding: 10px;
