@@ -1,0 +1,29 @@
+/* ==========================================================
+   Æther Seedbar - Aither
+   Æther with a green bar on the rows you are seeding.
+
+   Author  AzureBelmont
+   Repo    github.com/AzureBelmont/aither-css
+   Version 1.0
+   Base    Pulls aether.css in automatically, so every fix to the
+           theme flows through here too. Site style must be set
+           to "Aither Dark".
+   Install Settings -> General -> External CSS Stylesheet
+           Paste this URL INSTEAD of aether.css
+
+   Notes
+   ----------------------------------------------------------
+   Only one thing differs from the theme: a torrent row you are
+   seeding gets a green bar on its left edge, in the site's own
+   seeder green, so a long list can be checked at a glance. The
+   seeder count keeps its glow. A pinned row you are seeding
+   shows green first, then the theme's accent beside it.
+   ========================================================== */
+@import url('https://azurebelmont.github.io/aither-css/aether.css');
+
+html body tbody tr:has(> td.torrent-activity-indicator--seeding) > td:first-child{
+  box-shadow: inset 4px 0 0 var(--torrent-row-seeders-fg, #3fb618) !important;
+}
+html body tbody tr[class*="sticky"]:has(> td.torrent-activity-indicator--seeding) > td:first-child{
+  box-shadow: inset 4px 0 0 var(--torrent-row-seeders-fg, #3fb618), inset 7px 0 0 var(--at-accent, currentColor) !important;
+}
