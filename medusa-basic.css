@@ -9,7 +9,7 @@
 
    Author  AzureBelmont
    Repo    github.com/AzureBelmont/aither-css
-   Version 0.8 preview
+   Version 0.9 preview
    Base    Site style must be set to "Aither Dark".
    Install Settings -> General -> External CSS Stylesheet
 
@@ -3240,6 +3240,8 @@ html body{--md-grain:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/
 html body ::selection{background:rgba(150,200,112,.3);color:#fff;}
 html body header nav.top-nav a.top-nav__branding:has(> img) > img{display:none !important;}
 html body header nav.top-nav a.top-nav__branding:has(> img)::before{content:"\f716";flex:none;margin-right:9px;font-family:"Font Awesome 6 Pro" !important;font-weight:100 !important;font-style:normal !important;font-size:30px !important;line-height:1 !important;-webkit-font-smoothing:antialiased;color:var(--md-gold) !important;-webkit-text-fill-color:var(--md-gold) !important;filter:drop-shadow(0 0 8px rgba(217,191,122,.25));}
+html body .filmclub__torrent_links,html body .panel__body > code > a{color:var(--at-accent) !important;}
+html body .filmclub__torrent_links:hover,html body .panel__body > code > a:hover{color:#b2dc92 !important;}
 html body table.data-table > tbody > tr > td.notification--unread{box-shadow:inset 3px 0 0 var(--md-gold) !important;}
 html body li:has(> .topic-listing__item--unread){box-shadow:inset 3px 0 0 var(--md-gold) !important;}
 html body::before{background:var(--md-grain) repeat 0 0/480px 480px,linear-gradient(180deg,#0f1c14 0%,#090b0a 44%,#050605 100%);}
