@@ -7,7 +7,7 @@
 
    Author  AzureBelmont
    Repo    github.com/AzureBelmont/aither-css
-   Version 0.12 preview
+   Version 0.13 preview
    Base    Site style must be set to "Aither Dark".
    Install Settings -> General -> External CSS Stylesheet
 
@@ -1766,6 +1766,9 @@ html body main.page__stats--group-requirements .group-requirements__group--separ
 @media (min-width:1400px){
 html body{--trim-x:18px;--trim-y:6px;}
 }
+@media screen and (max-width:767px){html body dialog.dialog{top:6px !important;bottom:auto !important;margin-top:0 !important;margin-bottom:0 !important;height:auto !important;max-height:calc(100% - 12px) !important;}}
+@supports (height:100svh){@media screen and (max-width:767px){html body dialog.dialog{max-height:calc(min(100%,100svh) - 12px) !important;}}}
+@media screen and (max-width:767px) and (pointer:coarse){html body dialog.dialog{box-sizing:border-box !important;padding-bottom:80px !important;}html body dialog.dialog > :last-child{border-bottom-left-radius:inherit !important;border-bottom-right-radius:inherit !important;}}
 
 @media (min-width:1400px){
   html body{
