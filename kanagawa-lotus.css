@@ -1935,3 +1935,6 @@ html body li.top-nav__dropdown ul li a.top-nav__username:hover{
     display: none !important;
   }
 }
+@media screen and (max-width:767px){html body dialog.dialog{top:6px !important;bottom:auto !important;margin-top:0 !important;margin-bottom:0 !important;height:auto !important;max-height:calc(100% - 12px) !important;}}
+@supports (height:100svh){@media screen and (max-width:767px){html body dialog.dialog{max-height:calc(min(100%,100svh) - 12px) !important;}}}
+@media screen and (max-width:767px) and (pointer:coarse){html body dialog.dialog{box-sizing:border-box !important;padding-bottom:80px !important;}html body dialog.dialog > :last-child{border-bottom-left-radius:inherit !important;border-bottom-right-radius:inherit !important;}}
