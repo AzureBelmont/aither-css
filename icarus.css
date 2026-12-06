@@ -7,7 +7,7 @@
 
    Author  AzureBelmont
    Repo    github.com/AzureBelmont/aither-css
-   Version 0.3 preview
+   Version 0.4 preview
    Base    Site style must be set to "Light".
    Install Settings -> General -> External CSS Stylesheet
 
@@ -3471,6 +3471,8 @@ html body::before{background:linear-gradient(180deg,#f5f2e9 0%,#e9f0f7 36%,#dfe9
 html body ::selection{background:rgba(31,85,160,.22);color:#0d1626; -webkit-text-fill-color: currentColor;}
 html body header nav.top-nav a.top-nav__branding:has(> img) > img{display:none !important;}
 html body header nav.top-nav a.top-nav__branding:has(> img)::before{content:"\f56b";flex:none;margin-right:9px;font-family:"Font Awesome 6 Pro" !important;font-weight:300 !important;font-style:normal !important;font-size:26px !important;line-height:1 !important;-webkit-font-smoothing:antialiased;color:var(--ic-honey-deep) !important;-webkit-text-fill-color:var(--ic-honey-deep) !important;}
+:where(html body) a{color:var(--at-accent); -webkit-text-fill-color: currentColor;}
+html body a[class*="-listing__"]:visited{color:#5c4c8c !important; -webkit-text-fill-color: currentColor !important;}
 html body a.torrent-search--list__name,html body a.torrent-search--list__name:link{color:var(--at-text) !important; -webkit-text-fill-color: currentColor !important;}
 html body a.torrent-search--list__name:hover{color:var(--at-accent) !important; -webkit-text-fill-color: currentColor !important;}
 html body [class*="compact-search"] input.form__text:focus,html body .quick-search__input:focus{background:#ffffff !important;}
@@ -3484,12 +3486,12 @@ html body .top-nav::before{content:"";position:fixed;left:0;top:0;width:var(--ra
 html body .top-nav ul.top-nav__ratio-bar{background:#d5e3f1 !important;border-top-color:transparent !important;}
 html body .top-nav ul.top-nav__ratio-bar::before{content:"";position:absolute;left:-12px;right:-12px;bottom:100%;height:46px;pointer-events:none;background:var(--ic-sea) repeat-x left bottom/236px 46px,linear-gradient(180deg,rgba(213,227,241,0),#d5e3f1 78%);}
 html body nav.secondary-nav::before{content:"";position:absolute;top:0;right:0;width:640px;height:var(--bar);z-index:-1;pointer-events:none;background:var(--ic-sun) no-repeat right top/640px 52px;}
-html body nav.top-nav > ul.top-nav__main-menus > li:first-of-type::before{content:"";position:fixed;left:150px;top:150px;width:80px;height:64px;z-index:-1;pointer-events:none;background:var(--ic-figure) no-repeat center/80px 64px;opacity:.82;}
+html body nav.top-nav > ul.top-nav__main-menus > li:first-of-type::before{content:"";position:fixed;left:162px;top:150px;width:70px;height:56px;z-index:-1;pointer-events:none;background:var(--ic-figure) no-repeat center/70px 56px;opacity:.82;}
 }
 @supports (animation-timeline:scroll()){
 @media (min-width:1400px) and (prefers-reduced-motion:no-preference){
 html body nav.top-nav > ul.top-nav__main-menus > li:first-of-type::before{animation:ic-fall linear both;animation-timeline:scroll(root block);will-change:transform;}
-html body nav.top-nav > ul.top-nav__main-menus > li:first-of-type::after{content:"";position:fixed;left:142px;top:178px;width:96px;height:calc(var(--ic-drop) - 160px);z-index:-1;pointer-events:none;background:var(--ic-trail) repeat-y left top/96px 600px;animation:ic-shed linear both;animation-timeline:scroll(root block);}
+html body nav.top-nav > ul.top-nav__main-menus > li:first-of-type::after{content:"";position:fixed;left:140px;top:178px;width:96px;height:calc(var(--ic-drop) - 160px);z-index:-1;pointer-events:none;background:var(--ic-trail) repeat-y left top/96px 600px;animation:ic-shed linear both;animation-timeline:scroll(root block);}
 }
 }
 @keyframes ic-fall{0%{transform:translateY(0) rotate(0deg);opacity:.82;}12%{transform:translateY(calc(var(--ic-drop) * .05)) rotate(6deg);opacity:.82;}94%{opacity:.82;}100%{transform:translateY(var(--ic-drop)) rotate(176deg);opacity:0;}}
