@@ -7,7 +7,7 @@
 
    Author  AzureBelmont
    Repo    github.com/AzureBelmont/aither-css
-   Version 0.13 preview
+   Version 0.14 preview
    Base    Site style must be set to "Aither Dark".
    Install Settings -> General -> External CSS Stylesheet
 
@@ -1769,6 +1769,38 @@ html body{--trim-x:18px;--trim-y:6px;}
 @media screen and (max-width:767px){html body dialog.dialog{top:6px !important;bottom:auto !important;margin-top:0 !important;margin-bottom:0 !important;height:auto !important;max-height:calc(100% - 12px) !important;}}
 @supports (height:100svh){@media screen and (max-width:767px){html body dialog.dialog{max-height:calc(min(100%,100svh) - 12px) !important;}}}
 @media screen and (max-width:767px) and (pointer:coarse){html body dialog.dialog{box-sizing:border-box !important;padding-bottom:80px !important;}html body dialog.dialog > :last-child{border-bottom-left-radius:inherit !important;border-bottom-right-radius:inherit !important;}}
+@media screen and (max-width:767px){
+html:root body .torrent-search--list__results table.data-table{display:block !important;width:100% !important;}
+html:root body .torrent-search--list__results table.data-table > thead{display:block !important;}
+html:root body .torrent-search--list__results table.data-table > tbody{display:flex !important;flex-direction:column !important;gap:8px !important;padding-top:8px !important;}
+html:root body .torrent-search--list__results table.data-table > tbody > tr.torrent-search--list__no-poster-row{grid-template-columns:minmax(0,1.5fr) minmax(0,1.15fr) minmax(0,.9fr) minmax(0,.55fr) minmax(0,.55fr) minmax(0,.55fr) !important;grid-template-rows:auto !important;grid-template-areas:"format format format buttons buttons buttons" "overview overview overview overview overview overview" "age size rating seeders leechers completed" !important;padding:4px 4px 6px !important;border:1px solid var(--at-border) !important;border-radius:12px !important;background:var(--at-bg2) !important;}
+html:root body .torrent-search--list__results table.data-table > tbody > tr.torrent-search--list__no-poster-row > td{padding:2px 6px !important;border:0 !important;background:transparent !important;min-width:0 !important;}
+html:root body tr.torrent-search--list__no-poster-row > td.torrent-search--list__format > div{flex-direction:row !important;align-items:center !important;justify-content:flex-start !important;gap:8px !important;height:100% !important;}
+html:root body tr.torrent-search--list__no-poster-row .torrent-search--list__category > i.category__icon{font-size:16px !important;padding:0 !important;}
+html:root body tr.torrent-search--list__no-poster-row .torrent-search--list__resolution-and-type{flex-direction:row !important;gap:6px !important;font-size:12px !important;line-height:16px !important;white-space:nowrap !important;}
+html:root body tr.torrent-search--list__no-poster-row > td.torrent-search--list__buttons{justify-content:flex-end !important;}
+html:root body tr.torrent-search--list__no-poster-row > td.torrent-search--list__buttons .form__standard-icon-button{width:44px !important;height:36px !important;min-height:0 !important;padding:0 !important;}
+html:root body tr.torrent-search--list__no-poster-row > td.torrent-search--list__overview{grid-template-columns:minmax(0,1fr) !important;}
+html:root body tr.torrent-search--list__no-poster-row > td.torrent-search--list__overview > div{grid-template-columns:max-content minmax(0,1fr) !important;row-gap:0 !important;min-width:0 !important;}
+html:root body tr.torrent-search--list__no-poster-row .torrent-search--list__uploader{padding:2px 0 !important;}
+html:root body tr.torrent-search--list__no-poster-row .torrent-icons{flex-wrap:wrap !important;min-width:0 !important;row-gap:2px !important;}
+html:root body .torrent-search--list__results table.data-table > thead > tr{width:100% !important;box-sizing:border-box !important;}
+html:root body .torrent-search--list__results table.data-table > thead > tr > th{flex:1 1 auto !important;min-width:0 !important;padding-left:3px !important;padding-right:3px !important;}
+html:root body tr.torrent-search--list__no-poster-row a.torrent-search--list__name{padding:0 0 2px !important;font-size:15px !important;line-height:20px !important;overflow-wrap:anywhere !important;}
+html:root body tr.torrent-search--list__no-poster-row > td:is(.torrent-search--list__age,.torrent-search--list__size,.torrent-search--list__rating,.torrent-search--list__seeders,.torrent-search--list__leechers,.torrent-search--list__completed){font-size:12px !important;line-height:22px !important;white-space:nowrap !important;justify-items:start !important;text-align:left !important;}
+html:root body tr.torrent-search--list__no-poster-row > td:is(.torrent-search--list__seeders,.torrent-search--list__leechers,.torrent-search--list__completed){text-align:center !important;padding-left:0 !important;padding-right:0 !important;}
+html:root body nav.top-nav > button.top-nav__toggle{min-width:44px !important;min-height:44px !important;margin:-13px -9px -13px 0 !important;}
+html:root body tr.torrent-search--list__no-poster-row > td.torrent-search--list__buttons{padding-right:0 !important;}
+html:root body tr.torrent-search--list__no-poster-row > td.torrent-search--list__buttons > div{justify-content:flex-end !important;gap:2px !important;}
+html:root body tr.torrent-search--list__no-poster-row > td.torrent-search--list__buttons .form__standard-icon-button > i{line-height:36px !important;text-align:center !important;}
+html:root body tr.torrent-search--list__no-poster-row > td:is(.torrent-search--list__seeders,.torrent-search--list__leechers,.torrent-search--list__completed) > a{display:inline-flex !important;align-items:center !important;justify-content:center !important;min-height:0 !important;}
+html:root body tr.torrent-search--list__no-poster-row > td:is(.torrent-search--list__seeders,.torrent-search--list__leechers,.torrent-search--list__completed) > a::before{font-family:"Font Awesome 6 Pro" !important;font-weight:900 !important;line-height:22px !important;margin-right:4px !important;opacity:.6 !important;}
+html:root body tr.torrent-search--list__no-poster-row > td.torrent-search--list__seeders > a::before{content:"\f062";}
+html:root body tr.torrent-search--list__no-poster-row > td.torrent-search--list__leechers > a::before{content:"\f063";}
+html:root body tr.torrent-search--list__no-poster-row > td.torrent-search--list__completed > a::before{content:"\f00c";}
+html:root body nav.secondary-nav:has(> ul.nav-tabsV2 > li) > ol.breadcrumbsV2{display:none !important;}
+html:root body nav.secondary-nav > ul.nav-tabsV2 > li > a{padding-top:9px !important;padding-bottom:9px !important;}
+}
 
 @media (min-width:1400px){
   html body{
