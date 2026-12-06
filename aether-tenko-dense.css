@@ -4,7 +4,7 @@
 
    Author  AzureBelmont
    Repo    github.com/AzureBelmont/aither-css
-   Version 0.1 preview
+   Version 0.2 preview
    Base    Pulls aether-tenko.css in automatically, so every fix to the
            theme flows through here too. Site style must be set
            to "Aither Dark".
@@ -18,10 +18,12 @@
    so twice as many fit on a screen. The uploader and the
    small icons move up beside the name. A long name wraps to
    a second line; it is never cut short. Columns, colours and
-   every other page are the theme's own.
+   every other page are the theme's own. On a phone the theme's
+   own phone layout is used instead.
    ========================================================== */
 @import url('https://azurebelmont.github.io/aither-css/aether-tenko.css');
 
+@media (min-width:768px){
 html body .torrent-search--list__results table.data-table > tbody{gap:2px !important;}
 html body .torrent-search--list__results table.data-table > tbody > tr.torrent-search--list__no-poster-row{border-radius:7px !important;}
 html body .torrent-search--list__results table.data-table > tbody > tr.torrent-search--list__no-poster-row > td{padding:3px 7px !important;}
@@ -34,3 +36,4 @@ html body tr.torrent-search--list__no-poster-row a.torrent-search--list__name{pa
 html body tr.torrent-search--list__no-poster-row > td.torrent-search--list__buttons{align-items:center !important;}
 html body tr.torrent-search--list__no-poster-row > td.torrent-search--list__buttons .form__standard-icon-button{width:30px !important;height:26px !important;min-height:0 !important;padding:0 !important;}
 html body tr.torrent-search--list__no-poster-row > td > a[class*="-count"]{min-height:0 !important;height:100% !important;}
+}
