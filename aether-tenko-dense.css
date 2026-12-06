@@ -1,0 +1,36 @@
+/* ==========================================================
+   Æther Tenko Dense - Aither
+   Æther Tenko with a tighter torrent list.
+
+   Author  AzureBelmont
+   Repo    github.com/AzureBelmont/aither-css
+   Version 0.1 preview
+   Base    Pulls aether-tenko.css in automatically, so every fix to the
+           theme flows through here too. Site style must be set
+           to "Aither Dark".
+   Install Settings -> General -> External CSS Stylesheet
+           Paste this URL INSTEAD of aether-tenko.css
+
+   Notes
+   ----------------------------------------------------------
+   Only the torrent list differs from the theme, and only in
+   List layout with posters off: rows are about half as tall,
+   so twice as many fit on a screen. The uploader and the
+   small icons move up beside the name. A long name wraps to
+   a second line; it is never cut short. Columns, colours and
+   every other page are the theme's own.
+   ========================================================== */
+@import url('https://azurebelmont.github.io/aither-css/aether-tenko.css');
+
+html body .torrent-search--list__results table.data-table > tbody{gap:2px !important;}
+html body .torrent-search--list__results table.data-table > tbody > tr.torrent-search--list__no-poster-row{border-radius:7px !important;}
+html body .torrent-search--list__results table.data-table > tbody > tr.torrent-search--list__no-poster-row > td{padding:3px 7px !important;}
+html body tr.torrent-search--list__no-poster-row > td.torrent-search--list__format > div{flex-direction:row !important;align-items:center !important;justify-content:flex-start !important;gap:8px !important;padding-left:4px !important;}
+html body tr.torrent-search--list__no-poster-row .torrent-search--list__category > i.category__icon{font-size:15px !important;padding:0 !important;width:18px !important;text-align:center !important;}
+html body tr.torrent-search--list__no-poster-row .torrent-search--list__resolution-and-type{font-size:11px !important;line-height:13px !important;align-items:flex-start !important;}
+html body tr.torrent-search--list__no-poster-row > td.torrent-search--list__overview > div{display:grid !important;grid-template:auto / minmax(0,1fr) max-content max-content !important;align-items:center !important;column-gap:12px !important;row-gap:0 !important;width:100% !important;}
+html body tr.torrent-search--list__no-poster-row > td.torrent-search--list__overview > div > *{grid-area:auto !important;}
+html body tr.torrent-search--list__no-poster-row a.torrent-search--list__name{padding:0 !important;font-size:14px !important;line-height:19px !important;min-width:0 !important;}
+html body tr.torrent-search--list__no-poster-row > td.torrent-search--list__buttons{align-items:center !important;}
+html body tr.torrent-search--list__no-poster-row > td.torrent-search--list__buttons .form__standard-icon-button{width:30px !important;height:26px !important;min-height:0 !important;padding:0 !important;}
+html body tr.torrent-search--list__no-poster-row > td > a[class*="-count"]{min-height:0 !important;height:100% !important;}
