@@ -9,7 +9,7 @@
 
    Author  AzureBelmont
    Repo    github.com/AzureBelmont/aither-css
-   Version 0.14 preview
+   Version 0.15 preview
    Base    Site style must be set to "Aither Dark".
    Install Settings -> General -> External CSS Stylesheet
 
@@ -1837,9 +1837,7 @@ html:root body nav.secondary-nav > ul.nav-tabsV2 > li > a{padding-top:9px !impor
     gap: 10px !important;
     padding: 16px 12px 14px !important;
     margin: 0 !important;
-    overflow-y: auto !important;
-    overflow-x: hidden !important;
-    scrollbar-width: none;
+    overflow: visible !important;
     background: var(--at-bg) !important;
     border: 0 !important;
     border-right: 1px solid var(--at-border) !important;
@@ -1847,9 +1845,6 @@ html:root body nav.secondary-nav > ul.nav-tabsV2 > li > a{padding-top:9px !impor
     backdrop-filter: none !important;
     -webkit-backdrop-filter: none !important;
     z-index: 30 !important;
-  }
-  html body .top-nav::-webkit-scrollbar{
-    display: none;
   }
   html body .top-nav::after{
     content: "";
@@ -2272,9 +2267,6 @@ html:root body nav.secondary-nav > ul.nav-tabsV2 > li > a{padding-top:9px !impor
   }
 }
 @media (min-width:1400px) and (min-height:870px){
-  html body .top-nav{
-    overflow: visible !important;
-  }
   html body .quick-search{
     box-shadow: none !important;
   }
@@ -2482,6 +2474,21 @@ html:root body nav.secondary-nav > ul.nav-tabsV2 > li > a{padding-top:9px !impor
   html body .top-nav ul.top-nav__ratio-bar{
     position: static !important;
     margin-top: 8px !important;
+  }
+}
+@media (min-width:1400px) and (max-height:869px){
+  html body .top-nav__main-menus{
+    flex: 1 1 auto !important;
+    min-height: 0 !important;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+    scrollbar-width: none;
+  }
+  html body .top-nav__main-menus::-webkit-scrollbar{
+    display: none;
+  }
+  html body .top-nav__main-menus > li{
+    flex: none !important;
   }
 }
 @media (min-width:1400px){
