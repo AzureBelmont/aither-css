@@ -2325,3 +2325,18 @@ html body li.top-nav__dropdown ul li a.top-nav__username:hover{
 @media screen and (max-width:767px){html body dialog.dialog{top:6px !important;bottom:auto !important;margin-top:0 !important;margin-bottom:0 !important;height:auto !important;max-height:calc(100% - 12px) !important;}}
 @supports (height:100svh){@media screen and (max-width:767px){html body dialog.dialog{max-height:calc(min(100%,100svh) - 12px) !important;}}}
 @media screen and (max-width:767px) and (pointer:coarse){html body dialog.dialog{box-sizing:border-box !important;padding-bottom:80px !important;}html body dialog.dialog > :last-child{border-bottom-left-radius:inherit !important;border-bottom-right-radius:inherit !important;}}
+@media screen and (max-width:767px){
+html body .meta__chip-container{overflow-x:auto !important;overflow-y:hidden !important;max-height:none !important;-webkit-mask-image:none !important;mask-image:none !important;}
+html body .playlist__torrents{grid-template-columns:minmax(0,1fr) !important;}
+html body .playlist__torrent-container{min-width:0 !important;}
+html body .playlist__torrent-container > article.torrent-card{width:100% !important;}
+html body article.torrent-card{min-width:0 !important;height:auto !important;grid-template-columns:147px minmax(0,1fr) !important;grid-template-rows:minmax(40px,auto) 220px minmax(40px,auto) !important;}
+html body article.torrent-card .torrent-card__figure{width:147px !important;margin:0 !important;}
+html body article.torrent-card .torrent-card__image{width:147px !important;height:220px !important;object-fit:contain !important;}
+html body article.torrent-card > .torrent-card__header{height:auto !important;min-height:40px !important;white-space:normal !important;gap:10px !important;}
+html body article.torrent-card > .torrent-card__header > .torrent-card__left-header{white-space:normal !important;min-width:0 !important;flex:1 1 auto !important;overflow-wrap:anywhere !important;}
+html body article.torrent-card > .torrent-card__header > .torrent-card__left-header > *{white-space:normal !important;}
+html body article.torrent-card > .torrent-card__header > .torrent-card__right-header{flex:none !important;}
+html body .panelV2:has(> table.data-table),html body .panel__body:has(> table.data-table){overflow-x:auto !important;}
+}
+html body li.featured-carousel__slide{min-width:min(320px,100%) !important;}
