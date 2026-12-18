@@ -7,7 +7,7 @@
 
    Author  AzureBelmont
    Repo    github.com/AzureBelmont/aither-css
-   Version 0.6 preview
+   Version 0.7 preview
    Base    Site style must be set to "Light".
    Install Settings -> General -> External CSS Stylesheet
 
@@ -2009,6 +2009,12 @@ html:root body article.torrent-card > .torrent-card__header > .torrent-card__lef
 html:root body article.torrent-card > .torrent-card__header > .torrent-card__left-header > *{white-space:normal !important;}
 html:root body article.torrent-card > .torrent-card__header > .torrent-card__right-header{flex:none !important;}
 html:root body .panelV2:has(> table.data-table),html:root body .panel__body:has(> table.data-table){overflow-x:auto !important;}
+}
+@media (min-width:901px){
+html:root body table.similar-torrents__torrents tbody + tbody{border-top:0 !important;}
+html:root body table.similar-torrents__torrents > tbody > tr + tr > td{background-image:linear-gradient(var(--at-border),var(--at-border)) !important;background-size:100% 1px !important;background-repeat:no-repeat !important;background-position:0 0 !important;}
+html:root body table.similar-torrents__torrents > tbody + tbody > tr:first-child > :is(td,th){background-image:linear-gradient(color-mix(in srgb,var(--at-accent) 30%,transparent),color-mix(in srgb,var(--at-accent) 30%,transparent)) !important;background-size:100% 1px !important;background-repeat:no-repeat !important;background-position:0 0 !important;}
+html:root body table.similar-torrents__torrents h3.torrent-search--grouped__name{padding-top:6px !important;padding-bottom:6px !important;}
 }
 
 @media (min-width:1400px){

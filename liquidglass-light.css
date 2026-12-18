@@ -2445,3 +2445,9 @@ html body article.torrent-card > .torrent-card__header > .torrent-card__right-he
 html body .panelV2:has(> table.data-table),html body .panel__body:has(> table.data-table){overflow-x:auto !important;}
 }
 html body li.featured-carousel__slide{min-width:min(320px,100%) !important;}
+@media (min-width:901px){
+html body table.similar-torrents__torrents tbody + tbody{border-top:0 !important;}
+html body table.similar-torrents__torrents > tbody > tr + tr > td{background-image:linear-gradient(var(--at-border),var(--at-border)) !important;background-size:100% 1px !important;background-repeat:no-repeat !important;background-position:0 0 !important;}
+html body table.similar-torrents__torrents > tbody + tbody > tr:first-child > :is(td,th){background-image:linear-gradient(color-mix(in srgb,var(--at-accent) 30%,transparent),color-mix(in srgb,var(--at-accent) 30%,transparent)) !important;background-size:100% 1px !important;background-repeat:no-repeat !important;background-position:0 0 !important;}
+html body table.similar-torrents__torrents h3.torrent-search--grouped__name{padding-top:6px !important;padding-bottom:6px !important;}
+}
