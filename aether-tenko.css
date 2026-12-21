@@ -6,7 +6,7 @@
 
    Author  AzureBelmont
    Repo    github.com/AzureBelmont/aither-css
-   Version 1.22
+   Version 1.23
    Base    Site style must be set to "Aither Dark".
    Install Settings -> General -> External CSS Stylesheet
 
@@ -2648,8 +2648,9 @@ html body li.pagination__next--disabled:hover{
     color: #050508 !important;
   }
   html body article.chatbox-message{
-    border-bottom-color: transparent !important;
-    border-radius: 10px !important;
+    border-bottom-color: color-mix(in srgb,var(--at-border) 65%,transparent) !important;
+    border-radius: 0 !important;
+    background-color: transparent !important;
   }
 }
 html body .top-nav__site-logo{
