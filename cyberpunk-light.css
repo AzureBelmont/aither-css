@@ -2155,3 +2155,4 @@ html body table.similar-torrents__torrents > tbody > tr + tr > td{background-ima
 html body table.similar-torrents__torrents > tbody + tbody > tr:first-child > :is(td,th){background-image:linear-gradient(color-mix(in srgb,var(--at-accent) 30%,transparent),color-mix(in srgb,var(--at-accent) 30%,transparent)) !important;background-size:100% 1px !important;background-repeat:no-repeat !important;background-position:0 0 !important;}
 html body table.similar-torrents__torrents h3.torrent-search--grouped__name{padding-top:6px !important;padding-bottom:6px !important;}
 }
+html body .meta__actions > ul.meta__dropdown,html body .torrent-meta__actions > .torrent-meta__dropdown{top:32px !important;}
