@@ -1879,3 +1879,6 @@ html body table.similar-torrents__torrents > tbody + tbody > tr:first-child > :i
 html body table.similar-torrents__torrents h3.torrent-search--grouped__name{padding-top:6px !important;padding-bottom:6px !important;}
 }
 html body .meta__actions > ul.meta__dropdown,html body .torrent-meta__actions > .torrent-meta__dropdown{top:32px !important;}
+html body main.page__internal--index section.panelV2{overflow:visible !important;}
+html body main.page__internal--index section.panelV2 > :first-child{border-top-left-radius:inherit !important;border-top-right-radius:inherit !important;}
+html body main.page__internal--index section.panelV2 > :last-child{border-bottom-left-radius:inherit !important;border-bottom-right-radius:inherit !important;}
