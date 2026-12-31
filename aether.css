@@ -5,7 +5,7 @@
 
    Author  AzureBelmont
    Repo    github.com/AzureBelmont/aither-css
-   Version 1.21
+   Version 1.22
    Base    Site style must be set to "Aither Dark".
    Install Settings -> General -> External CSS Stylesheet
 
@@ -3297,4 +3297,15 @@ html body table.data-table > tbody > tr:has(> td.notification--unread) .data-tab
 html body .meta__actions > ul.meta__dropdown,
 html body .torrent-meta__actions > .torrent-meta__dropdown{
   top: 32px !important;
+}
+html body main.page__internal--index section.panelV2{
+  overflow: visible !important;
+}
+html body main.page__internal--index section.panelV2 > :first-child{
+  border-top-left-radius: inherit !important;
+  border-top-right-radius: inherit !important;
+}
+html body main.page__internal--index section.panelV2 > :last-child{
+  border-bottom-left-radius: inherit !important;
+  border-bottom-right-radius: inherit !important;
 }
